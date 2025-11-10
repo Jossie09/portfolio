@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="project.html">Projects</a>
+    </nav>
+</header>
+
+<div class="contact-container">
+    <h2>Contact Me</h2>
+
+    <div class="contact-flex">
+
+        <!-- FORM -->
+        <form class="contact-form" onsubmit="showalert(); return false;">
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Your Email Address" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+
+        <!-- MAP -->
+        <div class="map">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d253691.8623718187!2d3.1987099296956125!3d6.52984981232723!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103b9228fa2a3999%3A0xd7a8324bddbba1f0!2sIkeja%2C%20Lagos!5e0!3m2!1sen!2sng!4v1756849893446!5m2!1sen!2sng" 
+                width="100%" 
+                height="350" 
+                style="border:0;" 
+                allowfullscreen=""
+                loading="lazy">
+            </iframe>
+        </div>
+
+    </div>
+
+    <!-- WhatsApp -->
+    <a class="whatsapp" href="https://wa.me/2348143122910" target="_blank">
+        <img src="img/WhatsApp.png" alt="Chat with me on WhatsApp">
+    </a>
+
+</div>
+
+<script>
+    function showalert(){
+        alert("Message Sent!");
+    }
+</script>
+
+</body>
+</html>
